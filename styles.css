@@ -291,6 +291,9 @@ main { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
 }
 .card .size { margin: 0; color: var(--gold-text); font-size: .9rem; line-height: 1.35; }
 
+.price { margin: .2rem 0 0; color: var(--maroon); font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
+.price:empty { display: none; }
+.detail-price { font-size: 1.5rem; margin: .35rem 0 .2rem; }
 .designs-line { margin: .15rem 0 0; color: var(--ink-soft); font-size: .85rem; line-height: 1.3; }
 .designs-line:empty { display: none; }
 

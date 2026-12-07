@@ -1,6 +1,6 @@
 # Catalog website
 
-A simple one-page site for showing neighbours every quilt, dohar and bedsheet design. No prices are shown.
+A simple one-page site for showing neighbours every quilt, dohar and bedsheet design. Prices show only where you have set one.
 
 ## 1. Your contact details
 
@@ -27,6 +27,10 @@ To add a photo to a product: add the next numbered `.jpg` to its folder, add a c
 In `products.js`, each product has `inStock: true` (shows "Available now") or `inStock: false` (shows "We'll order it", with a 5–7 day note). Change these as items sell out or arrive.
 
 Please check these flags, because a few lines in the original order were unclear: Hawamahal dohar, Jaipuri Leaf, and the single bedsheets.
+
+### Prices
+
+Add `price: 1899,` (rupees, no commas or ₹) to a product in `products.js` and the site shows "₹1,899" on its card and detail page. Products without a price show no price. The price is for the piece you have in hand.
 
 ## 4. Preview on your computer
 

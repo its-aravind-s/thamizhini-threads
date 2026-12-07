@@ -128,6 +128,10 @@
     return `${n} design${n === 1 ? "" : "s"}`;
   }
 
+  function priceText(p) {
+    return typeof p.price === "number" ? "\u20B9" + p.price.toLocaleString("en-IN") : "";
+  }
+
   function badge(p) {
     const b = document.createElement("span");
     b.className = p.inStock ? "badge in" : "badge order";
@@ -140,7 +144,7 @@
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "card";
-    btn.setAttribute("aria-label", `${p.name}, ${p.size}. ${p.inStock ? "Available now" : "We'll order it"}`);
+    btn.setAttribute("aria-label", `${p.name}, ${p.size}.${priceText(p) ? " " + priceText(p) + "." : ""} ${p.inStock ? "Available now" : "We'll order it"}`);
 
     const frame = document.createElement("div");
     frame.className = "frame";
@@ -162,10 +166,13 @@
     const size = document.createElement("p");
     size.className = "size";
     size.textContent = p.size;
+    const price = document.createElement("p");
+    price.className = "price";
+    price.textContent = priceText(p);
     const designs = document.createElement("p");
     designs.className = "designs-line";
     designs.textContent = designsLine(p);
-    body.append(h, size, designs, badge(p));
+    body.append(h, size, price, designs, badge(p));
 
     btn.append(frame, body);
     btn.addEventListener("click", () => openDetail(p));
@@ -310,6 +317,7 @@
     $("detail-cat").textContent = catById[p.category].label;
     $("detail-title").textContent = p.name;
     $("detail-size").textContent = p.size;
+    $("detail-price").textContent = priceText(p);
     const stock = $("detail-stock");
     stock.replaceChildren(badge(p));
     const note = document.createElement("span");

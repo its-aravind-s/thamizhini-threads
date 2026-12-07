@@ -21,6 +21,7 @@ window.CATEGORIES = [
 ];
 
 // inStock: true = available now, false = we can order it for you (5–7 days).
+// price: selling price in rupees (from the price tag). Leave it out to hide the price.
 // Photos are in images/<id>/ and listed in photos.js.
 window.PRODUCTS = [
   // Razai — hand quilts
@@ -98,6 +99,7 @@ window.PRODUCTS = [
     weight: "About 1.75 kg",
     features: ["Quilted", "Reversible", "Washable"],
     packing: "PVC zip bag",
+    price: 1899,
     inStock: true
   },
 
@@ -139,6 +141,7 @@ window.PRODUCTS = [
     weight: "About 1.6 kg for the pair",
     features: ["3 layers", "Piping on all 4 sides", "Printed on both sides", "Super soft", "Machine washable"],
     packing: "Premium bag",
+    price: 1899,
     inStock: true
   },
   {
@@ -152,6 +155,7 @@ window.PRODUCTS = [
     weight: "About 1.4 kg",
     features: ["3 layers", "Piping on all 4 sides", "100% fast colours", "Machine washable"],
     packing: "PVC bag",
+    price: 1699,
     inStock: true
   },
 
@@ -179,6 +183,7 @@ window.PRODUCTS = [
     pillow: "18 × 27 in",
     weight: "About 1.3 kg",
     features: ["Sides stitched", "100% fast colours", "Machine washable"],
+    price: 999,
     inStock: true
   },
   {
@@ -215,6 +220,7 @@ window.PRODUCTS = [
     pillow: "19 × 29 in, zip closure",
     weight: "About 1.3 kg",
     features: ["The Cotton Series"],
+    price: 1499,
     inStock: true
   },
   {
@@ -227,6 +233,7 @@ window.PRODUCTS = [
     pillow: "19 × 29 in, zip closure",
     weight: "About 1.3 kg",
     features: ["The Cotton Series", "Floral prints"],
+    price: 999,
     inStock: true
   },
   {
@@ -237,6 +244,7 @@ window.PRODUCTS = [
     dimensions: "100 × 108 in",
     fabric: "Cotton",
     features: ["Kalamkari and ikkat style prints", "Several designs; ask to see them all"],
+    price: 999,
     inStock: true
   },
   {
@@ -250,6 +258,7 @@ window.PRODUCTS = [
     weight: "About 1.4 kg",
     features: ["Barmer style prints", "100% fast colours", "Machine washable"],
     packing: "Zip bag with poster",
+    price: 1199,
     inStock: true
   },
   {
@@ -300,6 +309,7 @@ window.PRODUCTS = [
     pillow: "18 × 28 in",
     weight: "About 600 g",
     features: ["Leaf prints"],
+    price: 699,
     inStock: true
   },
   {
